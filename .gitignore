@@ -1,0 +1,4 @@
+# Trello exports contain private email-to-board addresses
+*.json
+*.docx
+~$*
